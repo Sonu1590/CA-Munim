@@ -33,6 +33,7 @@ playwright-report/
 playwright-results.json
 test-results/
 blob-report/
+test-results.zip
 
 # Screenshots / videos
 screenshots/
@@ -52,3 +53,14 @@ coverage-e2e/
 
 # Claude Code
 CLAUDE.md
+# Supabase CLI local state (also matches supabase/supabase/.temp)
+**/supabase/.temp/
+
+# Internal notes
+ISSUES.md
+
+# Environment files
+.env
+.env.*
+!.env.example
+e2e/.env.test
